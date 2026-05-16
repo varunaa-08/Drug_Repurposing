@@ -1,0 +1,11 @@
+pandas
+networkx
+torch
+torch-geometric
+scikit-learn
+streamlit
+pandas
+networkx
+openai
+python-dotenv
+groq
