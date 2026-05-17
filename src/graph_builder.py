@@ -20,7 +20,7 @@ def load_graph():
         dd = pd.read_csv(dd_path)
         ddi = pd.read_csv(ddi_path)
 
-        print("✅ Files loaded successfully")
+        print(" Files loaded successfully")
 
         # -------------------------------
         # DRUG - PROTEIN
@@ -55,16 +55,16 @@ def load_graph():
             G.add_node(d2, node_type="drug")
             G.add_edge(d1, d2, edge_type="interacts")
 
-        print(f"✅ Graph created: {len(G.nodes())} nodes, {len(G.edges())} edges")
+        print(f" Graph created: {len(G.nodes())} nodes, {len(G.edges())} edges")
 
         return G
 
     except FileNotFoundError as e:
-        print("❌ File not found:", e)
+        print(" File not found:", e)
         return None
 
     except Exception as e:
-        print("❌ Error while building graph:", e)
+        print(" Error while building graph:", e)
         return None
 
 

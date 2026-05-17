@@ -7,14 +7,14 @@ load_dotenv()
 api_key = os.getenv("GROQ_API_KEY")
 
 if not api_key:
-    raise ValueError("❌ GROQ_API_KEY not found in .env")
+    raise ValueError(" GROQ_API_KEY not found in .env")
 
 client = Groq(api_key=api_key)
 
 def ask_llm(prompt: str) -> str:
     try:
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",  # ✅ FIXED MODEL
+            model="llama-3.1-8b-instant",  
             messages=[
                 {"role": "system", "content": "You are a helpful clinical AI assistant."},
                 {"role": "user", "content": prompt}
@@ -25,4 +25,4 @@ def ask_llm(prompt: str) -> str:
         return response.choices[0].message.content
 
     except Exception as e:
-        return f"⚠️ LLM Error: {str(e)}"
+        return f" LLM Error: {str(e)}"

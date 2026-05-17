@@ -4,9 +4,9 @@ from src.agent import run_agent
 
 st.set_page_config(page_title="Clinical AI Assistant", layout="wide")
 
-st.title("💊 Clinical Decision Support Agent")
+st.title(" Clinical Decision Support Agent")
 
-st.warning("⚠️ This is not medical advice. Consult a doctor.")
+st.warning(" This is not medical advice. Consult a doctor.")
 
 # Load graph
 @st.cache_resource

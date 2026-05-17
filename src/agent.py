@@ -41,19 +41,19 @@ Instructions:
 
 Output Format:
 
-### 🧠 Analysis
+###  Analysis
 (what is happening medically)
 
-### 💊 Suggested Medications
+###  Suggested Medications
 (list with purpose)
 
-### ⚠️ Drug Interactions
+###  Drug Interactions
 (check based on input drugs)
 
-### 🛡️ Precautions
+###  Precautions
 (safety advice)
 
-### 👨‍⚕️ When to See a Doctor
+###  When to See a Doctor
 (clear conditions)
 
 Be medically responsible and structured.
@@ -65,4 +65,4 @@ Be medically responsible and structured.
         return response
 
     except Exception as e:
-        return f"⚠️ Agent Error: {str(e)}"
+        return f" Agent Error: {str(e)}"
